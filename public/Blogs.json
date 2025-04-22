@@ -1,0 +1,28 @@
+[
+    {   
+        "id":"1",
+        "que":"1. What is useState and how does it work in React?",
+        "ans":"useState holo react ar akti hook ja function component a state baboharer sujog dei"
+    },
+    {
+        "id":"2",
+        "que":"2. What is the purpose of useEffect in React?",
+        "ans":"useEffect amon akti hook ja side effect (jamon Api col, Dom update, Timer)porisalona korte babohar hoy"
+    },
+    {
+        "id":"3",
+        "que":"3. What is a custom hook in React and when should you use one?",
+        "ans":"jokon akoi doroner logic bivinno component a dorkar hoy tokon custom hook babohar hoy"
+    },
+    {
+        "id":"4",
+        "que":"4. Difference between controlled and uncontrolled components? Which one is better?",
+        "ans":"Controlled: Input value React state diye niontrito hoy",
+        "ans1":"Uncontrolled: Input value sorasori dom diye niontrito hoy Controlled: besi babohoto hoi karon ate purno niontron o validation sohoj hoy"
+    },
+    {
+        "id":"5",
+        "que":"5. Tell us something about useFormStatus() (explore and explain)",
+        "ans":"useFormStatus() holo akti React hook ja form ar bortoman status (jamon pending,success,error) trac korte babohar hoy"
+    }
+]

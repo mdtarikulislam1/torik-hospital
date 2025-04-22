@@ -1,12 +1,10 @@
 import React, { useEffect, useState } from 'react'
 import Search from './Search'
-// import { useLoaderData } from 'react-router'
 import MainDoctor from './MainDoctor'
 
 export default function Doctor() {
 const[data,setData]= useState([])
 
-  // const data = 
   useEffect(()=>{
     const getDoctor=async()=>{
       const res = await fetch('/Doctor.json')
@@ -16,7 +14,6 @@ const[data,setData]= useState([])
     }
     getDoctor()
   },[])
-// console.log(data)
 
   return (
     <>
