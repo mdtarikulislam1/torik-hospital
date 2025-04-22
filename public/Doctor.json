@@ -1,0 +1,102 @@
+[
+    {
+        "id":1,
+        "img":"https://i.ibb.co.com/BHP2WKwj/images-1.jpg",
+        "experiance":"4+ Years Experience",
+        "name":"Dr Jara",
+        "joggota":"Mbbs,Bcs Bachelor's Degree",
+        "reg":"Reg No: BD124520",
+        "workingarea":"sapahar medical college and hospital",
+        "at":"Sunday Monday Thusday",
+        "fee":"Taka: 550(incl,vat)per consulation"
+    },
+    {
+        "id":2,
+        "img":"https://i.ibb.co.com/jP2QDXGr/images.jpg",
+        "experiance":"5+ Years Experience",
+        "name":"Dr Tabassom",
+        "joggota":"Mbbs,Bcs Surgical Bachelor's Degree",
+        "reg":"Reg No: BD12452540",
+        "workingarea":"sapahar medical college and hospital in Bd",
+        "at":"Sunday Monday Thusday",
+        "fee":"Taka: 950(incl,vat)per consulation"
+    },
+    {
+        "id":3,
+        "img":"https://i.ibb.co.com/S7n5KVFK/images-2.jpg",
+        "experiance":"9+ Years Experience",
+        "name":"Dr Hero Alom",
+        "joggota":"Mbbs, Bachelor's Degree",
+        "reg":"Reg No: BD124520",
+        "workingarea":"Naogaon medical college and hospital",
+        "at":"Sunday Monday Wednesday Thusday",
+        "fee":"Taka: 850(incl,vat)per consulation"
+    },
+    {
+        "id":4,
+        "img":"https://i.ibb.co.com/9kLS0fmx/images-3.jpg",
+        "experiance":"1+ Years Experience",
+        "name":"Dr Eunus",
+        "joggota":"Mbbs,Bcs Bachelor's Degree",
+        "reg":"Reg No: BD121024520",
+        "workingarea":"sapahar medical college and hospital",
+        "at":"Sunday Monday Thusday",
+        "fee":"Taka: 1050(incl,vat)per consulation"
+    },
+    {
+        "id":5,
+        "img":"https://i.ibb.co.com/F44f2skh/images-4.jpg",
+        "experiance":"6+ Years Experience",
+        "name":"Dr Jony",
+        "joggota":"Mbbs,Bcs Bachelor's Degree",
+        "reg":"Reg No: BD12423520",
+        "workingarea":"sapahar medical college and hospital",
+        "at":"Sunday saterday Monday Thusday",
+        "fee":"Taka: 750(incl,vat)per consulation"
+    },
+    {
+        "id":6,
+        "img":"https://i.ibb.co.com/tppJGJQf/download.jpg",
+        "experiance":"4+ Years Experience",
+        "name":"Dr Jara",
+        "joggota":"Mbbs,Bcs Bachelor's Degree",
+        "reg":"Reg No: BD124520",
+        "workingarea":"sapahar medical college and hospital",
+        "at":"Sunday Monday Thusday",
+        "fee":"Taka: 550(incl,vat)per consulation"
+    },
+    {
+        "id":7,
+        "img":"https://i.ibb.co.com/vxkdzFGn/download-1.jpg",
+        "experiance":"2+ Years Experience",
+        "name":"Dr Jara",
+        "joggota":"Mbbs,Bcs Bachelor's Degree",
+        "reg":"Reg No: BD124520",
+        "workingarea":"sapahar medical college and hospital",
+        "at":"Sunday thusday friday Monday Thusday",
+        "fee":"Taka: 1150(incl,vat)per consulation"
+    },
+    {
+        "id":8,
+        "img":"https://i.ibb.co.com/XZm8RSbX/download-2.jpg",
+        "experiance":"0 Years Experience",
+        "name":"Dr Jara",
+        "joggota":"Mbbs,Bcs Bachelor's Degree",
+        "reg":"Reg No: BD124520",
+        "workingarea":"sapahar medical college and hospital",
+        "at":"Sunday Monday wednesday Thusday",
+        "fee":"Taka: 450(incl,vat)per consulation"
+    },
+    {
+        "id":9,
+        "img":"https://i.ibb.co.com/jP2QDXGr/images.jpg",
+        "experiance":"5+ Years Experience",
+        "name":"Dr Jara",
+        "joggota":"Mbbs,Bcs Bachelor's Degree",
+        "reg":"Reg No: BD158424520",
+        "workingarea":"Jahangir nagor medical college and hospital",
+        "at":"Sunday Monday Thusday",
+        "fee":"Taka: 650(incl,vat)per consulation"
+    }
+]
+
