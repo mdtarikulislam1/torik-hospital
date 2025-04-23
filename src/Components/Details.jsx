@@ -1,6 +1,6 @@
 import React from 'react'
 import { useLoaderData, useParams } from 'react-router'
-
+import { addDoctor } from './LocalStorage'
 export default function Details() {
 
     const detail = useLoaderData()
@@ -8,6 +8,14 @@ export default function Details() {
     const singledoctor = detail.find(doctors=>doctors.id===parseInt(id))
    const {img,joggota,name,reg,fee,workingarea,at}=singledoctor||{}
    const doctorAvailability = typeof at === 'string' ? at.split(' ') : [];
+
+
+const handledoctor =()=>{
+
+  addDoctor(singledoctor)
+}
+
+
   return (
     <div className='flex justify-center items-center bg-gray-100'>
     <div className='lg:w-10/12 w-11/12'>
@@ -45,7 +53,7 @@ export default function Details() {
     </div>
     <p className='font-bold text-center py-4'>Due to high patient volume, we are currently accepting appointments for today only. We appreciate your understanding and cooperation.</p>
     <div className='w-full bg-blue-700 py-1 rounded-2xl text-white active:bg-blue-200 active:text-black font-bold text-xl text-center'>
-    <button>Book Appointment Now</button>
+    <button onClick={handledoctor}>Book Appointment Now</button>
     </div>
  </div>
    </div>

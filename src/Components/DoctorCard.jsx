@@ -16,7 +16,7 @@ const {img,experiance,joggota,name,reg,id}=doctor
       <h3 className='font-semibold text-xl'>{name}</h3>
       <h4 className='text-lg text-gray-500 py-2 border-dashed border-b '>{joggota}</h4>
         <h4 className='py-2 text-gray-400'>{reg}</h4>
-        <Link to={`/details/${id}`}><h4 className='text-center bg-blue-100 py-1 rounded-2xl active:bg-blue-500 active:text-white border border-blue-400 '>View Details</h4></Link>
+        <Link to={`/details/${id}`}><h4 className='text-center py-1 rounded-2xl active:bg-blue-500 active:text-white border border-blue-600 '>View Details</h4></Link>
     </div>
   )
 }

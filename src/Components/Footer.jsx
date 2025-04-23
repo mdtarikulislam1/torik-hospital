@@ -21,9 +21,9 @@ export default function Footer() {
         <NavLink className={({isActive})=>isActive?'font-semibold  border-b-2 border-black pb-1':''} to='/contacts'>Contact Us</NavLink>
      </div>
      <div className='flex gap-4 justify-center items-center'>
-        <Link to='https://i.ibb.co.com/x8Ms2WJb/logo.png'><ImFacebook2  size={30}/></Link>
+        <Link to='https://www.facebook.com/?ref=homescreenpwa'><ImFacebook2  size={30}/></Link>
         <Link to='https://i.ibb.co.com/x8Ms2WJb/logo.png'><FaFacebookMessenger  size={30}/></Link>
-        <Link to='https://i.ibb.co.com/x8Ms2WJb/logo.png'><AiFillYoutube  size={40}/></Link>
+        <Link to='https://www.youtube.com/'><AiFillYoutube  size={40}/></Link>
      </div>
     </footer>
   )

@@ -8,7 +8,8 @@
         "reg":"Reg No: BD124520",
         "workingarea":"sapahar medical college and hospital",
         "at":"Sunday Monday Thusday",
-        "fee":"Taka: 550(incl,vat)per consulation"
+        "fee":"Taka: 550(incl,vat)per consulation",
+        "tk":1000
     },
     {
         "id":2,
@@ -19,7 +20,8 @@
         "reg":"Reg No: BD12452540",
         "workingarea":"sapahar medical college and hospital in Bd",
         "at":"Sunday Monday Thusday",
-        "fee":"Taka: 950(incl,vat)per consulation"
+        "fee":"Taka: 950(incl,vat)per consulation",
+        "tk":850
     },
     {
         "id":3,
@@ -30,7 +32,8 @@
         "reg":"Reg No: BD124520",
         "workingarea":"Naogaon medical college and hospital",
         "at":"Sunday Monday Wednesday Thusday",
-        "fee":"Taka: 850(incl,vat)per consulation"
+        "fee":"Taka: 850(incl,vat)per consulation",
+        "tk":255
     },
     {
         "id":4,
@@ -41,7 +44,8 @@
         "reg":"Reg No: BD121024520",
         "workingarea":"sapahar medical college and hospital",
         "at":"Sunday Monday Thusday",
-        "fee":"Taka: 1050(incl,vat)per consulation"
+        "fee":"Taka: 1050(incl,vat)per consulation",
+        "tk":255
     },
     {
         "id":5,
@@ -52,7 +56,8 @@
         "reg":"Reg No: BD12423520",
         "workingarea":"sapahar medical college and hospital",
         "at":"Sunday saterday Monday Thusday",
-        "fee":"Taka: 750(incl,vat)per consulation"
+        "fee":"Taka: 750(incl,vat)per consulation",
+        "tk":255
     },
     {
         "id":6,
@@ -63,7 +68,8 @@
         "reg":"Reg No: BD124520",
         "workingarea":"sapahar medical college and hospital",
         "at":"Sunday Monday Thusday",
-        "fee":"Taka: 550(incl,vat)per consulation"
+        "fee":"Taka: 550(incl,vat)per consulation",
+        "tk":255
     },
     {
         "id":7,
@@ -74,7 +80,8 @@
         "reg":"Reg No: BD124520",
         "workingarea":"sapahar medical college and hospital",
         "at":"Sunday thusday friday Monday Thusday",
-        "fee":"Taka: 1150(incl,vat)per consulation"
+        "fee":"Taka: 1150(incl,vat)per consulation",
+        "tk":255
     },
     {
         "id":8,
@@ -85,7 +92,8 @@
         "reg":"Reg No: BD124520",
         "workingarea":"sapahar medical college and hospital",
         "at":"Sunday Monday wednesday Thusday",
-        "fee":"Taka: 450(incl,vat)per consulation"
+        "fee":"Taka: 450(incl,vat)per consulation",
+        "tk":255
     },
     {
         "id":9,
@@ -96,7 +104,8 @@
         "reg":"Reg No: BD158424520",
         "workingarea":"Jahangir nagor medical college and hospital",
         "at":"Sunday Monday Thusday",
-        "fee":"Taka: 650(incl,vat)per consulation"
+        "fee":"Taka: 650(incl,vat)per consulation",
+        "tk":255
     }
 ]
 
