@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react'
 import Search from './Search'
 import MainDoctor from './MainDoctor'
-
+import Counter from './Counter';
 export default function Doctor() {
 const[data,setData]= useState([])
 
@@ -28,6 +28,12 @@ const[data,setData]= useState([])
     {/* mainsection */}
      <div>
       <MainDoctor data={data}/>
+     </div>
+     <h3 className='text-center font-bold text-2xl py-3'>We Provide Best Medical Services</h3>
+     <p className='text-center pb-10'>Our platform connects you with verified, experienced doctors across various specialties — all at your convenience. </p>
+     <div className='flex justify-center'>
+      {/* <h3 className='font-bold text-2xl text-center'>We Provide Best Medical Services</h3> */}
+     <Counter/>
      </div>
     </>
   )
