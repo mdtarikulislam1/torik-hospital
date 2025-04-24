@@ -11,7 +11,7 @@ const {img,experiance,joggota,name,reg,id}=doctor
       <img className='w-64 h-52 rounded-2xl shadow-2xl' src={img} alt="image" />
       <div className='flex justify-between items-center py-4 gap-2'>
         <p className='bg-green-100 font-bold py-1 px-3 rounded-2xl border border-green-300 text-green-700 '>Available</p>
-        <p  className='bg-blue-100 font-bold py-1 px-3 rounded-2xl border border-blue-300 text-blue-700 '>{experiance}</p>
+        <p  className=' font-bold py-1 px-3 rounded-2xl border border-blue-700 text-blue-700 '>{experiance}</p>
       </div>
       <h3 className='font-semibold text-xl'>{name}</h3>
       <h4 className='text-lg text-gray-500 py-2 border-dashed border-b '>{joggota}</h4>
