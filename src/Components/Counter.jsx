@@ -61,7 +61,7 @@ export default function Counter() {
    </div>
    <div className='bg-white p-2 lg:p-8 rounded-lg shadow-2xl'>
    <img className='w-10 h-10' src="https://i.ibb.co.com/mVRDhsbZ/images.png" alt="" />
-    <div className='font-bold text-2xl py-3'>
+    <div className='font-bold text-xl lg:text-2xl py-3'>
     <CountUp
     duration={10}
     enableScrollSpy
@@ -74,7 +74,7 @@ export default function Counter() {
     </div>
   )}
 </CountUp>
-<p className='font-bold'>Total review</p>
+<p className='font-semibold'>Total review</p>
     </div>
    </div>
     </div>
