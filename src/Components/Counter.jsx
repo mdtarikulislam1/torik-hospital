@@ -7,7 +7,7 @@ export default function Counter() {
 
    <div className='bg-white p-2 lg:p-8 rounded-lg'>
     <img className='w-10 h-10' src="https://i.ibb.co.com/jv0m73KJ/download-3.jpg" alt="doctors" />
-    <div className='font-bold text-2xl py-3'>
+    <div className='font-bold text-xl lg:text-2xl py-3'>
     <CountUp
     duration={10}
     enableScrollSpy
@@ -20,12 +20,12 @@ export default function Counter() {
     </div>
   )}
 </CountUp>
-<p className='font-bold'>Total Doctors</p>
+<p className='font-semibold'>Total Doctors</p>
     </div>
    </div>
    <div className='bg-white p-2 lg:p-8 rounded-lg shadow-2xl'>
    <img className='w-10 h-10' src="https://i.ibb.co.com/chMygc1b/download-4.jpg" alt="cliant" />
-    <div className='font-bold text-2xl py-3'>
+    <div className='font-bold text-xl lg:text-2xl py-3'>
     <CountUp
     duration={10}
     enableScrollSpy
@@ -38,12 +38,12 @@ export default function Counter() {
     </div>
   )}
 </CountUp>
-<p className='font-bold'>Total Patients</p>
+<p className='font-semibold'>Total Patients</p>
     </div>
    </div>
    <div className='bg-white p-2 lg:p-8 rounded-lg shadow-2xl'>
    <img className='w-10 h-10' src="https://i.ibb.co.com/bgcvP3jc/download-5.jpg" alt="" />
-    <div className='font-bold text-2xl py-3'>
+    <div className='font-bold text-xl lg:text-2xl py-3'>
     <CountUp
     duration={10}
     enableScrollSpy
@@ -56,7 +56,7 @@ export default function Counter() {
     </div>
   )}
 </CountUp>
-<p className='font-bold'>Total staffs</p>
+<p className='font-semibold'>Total staffs</p>
     </div>
    </div>
    <div className='bg-white p-2 lg:p-8 rounded-lg shadow-2xl'>

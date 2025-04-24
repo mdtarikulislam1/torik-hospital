@@ -8,7 +8,7 @@ const {img,experiance,joggota,name,reg,id}=doctor
   // console.log(doctor)
   return (
     <div className='mx-auto bg-white shadow-2xl p-6 rounded-2xl'>
-      <img className='w-64 h-52 rounded-2xl shadow-2xl' src={img} alt="image" />
+      <img className='w-64 h-52 mx-auto rounded-2xl shadow-2xl' src={img} alt="image" />
       <div className='flex justify-between items-center py-4 gap-2'>
         <p className='bg-green-100 font-bold py-1 px-3 rounded-2xl border border-green-300 text-green-700 '>Available</p>
         <p  className=' font-bold py-1 px-3 rounded-2xl border border-blue-700 text-blue-700 '>{experiance}</p>

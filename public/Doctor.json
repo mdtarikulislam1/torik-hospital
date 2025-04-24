@@ -8,7 +8,6 @@
         "reg":"Reg No: BD124520",
         "workingarea":"sapahar medical college and hospital",
         "at":"Sunday Monday Thusday",
-        "fee":"Taka: 550(incl,vat)per consulation",
         "tk":1000
     },
     {
@@ -20,7 +19,6 @@
         "reg":"Reg No: BD12452540",
         "workingarea":"sapahar medical college and hospital in Bd",
         "at":"Sunday Monday Thusday",
-        "fee":"Taka: 950(incl,vat)per consulation",
         "tk":850
     },
     {
@@ -32,8 +30,7 @@
         "reg":"Reg No: BD124520",
         "workingarea":"Naogaon medical college and hospital",
         "at":"Sunday Monday Wednesday Thusday",
-        "fee":"Taka: 850(incl,vat)per consulation",
-        "tk":255
+        "tk":850
     },
     {
         "id":4,
@@ -44,8 +41,7 @@
         "reg":"Reg No: BD121024520",
         "workingarea":"sapahar medical college and hospital",
         "at":"Sunday Monday Thusday",
-        "fee":"Taka: 1050(incl,vat)per consulation",
-        "tk":255
+        "tk":1050
     },
     {
         "id":5,
@@ -56,56 +52,51 @@
         "reg":"Reg No: BD12423520",
         "workingarea":"sapahar medical college and hospital",
         "at":"Sunday saterday Monday Thusday",
-        "fee":"Taka: 750(incl,vat)per consulation",
-        "tk":255
+        "tk":750
     },
     {
         "id":6,
         "img":"https://i.ibb.co.com/tppJGJQf/download.jpg",
         "experiance":"4+ Years Experience",
-        "name":"Dr Jara",
+        "name":"Dr Masum",
         "joggota":"Mbbs,Bcs Bachelor's Degree",
         "reg":"Reg No: BD124520",
         "workingarea":"sapahar medical college and hospital",
         "at":"Sunday Monday Thusday",
-        "fee":"Taka: 550(incl,vat)per consulation",
-        "tk":255
+        "tk":750
     },
     {
         "id":7,
         "img":"https://i.ibb.co.com/vxkdzFGn/download-1.jpg",
         "experiance":"2+ Years Experience",
-        "name":"Dr Jara",
+        "name":"Dr Sifat",
         "joggota":"Mbbs,Bcs Bachelor's Degree",
         "reg":"Reg No: BD124520",
         "workingarea":"sapahar medical college and hospital",
         "at":"Sunday thusday friday Monday Thusday",
-        "fee":"Taka: 1150(incl,vat)per consulation",
-        "tk":255
+        "tk":1150
     },
     {
         "id":8,
         "img":"https://i.ibb.co.com/XZm8RSbX/download-2.jpg",
         "experiance":"0 Years Experience",
-        "name":"Dr Jara",
+        "name":"Dr Mokaddis",
         "joggota":"Mbbs,Bcs Bachelor's Degree",
         "reg":"Reg No: BD124520",
         "workingarea":"sapahar medical college and hospital",
         "at":"Sunday Monday wednesday Thusday",
-        "fee":"Taka: 450(incl,vat)per consulation",
-        "tk":255
+        "tk":450
     },
     {
         "id":9,
         "img":"https://i.ibb.co.com/jP2QDXGr/images.jpg",
         "experiance":"5+ Years Experience",
-        "name":"Dr Jara",
+        "name":"Dr torikul",
         "joggota":"Mbbs,Bcs Bachelor's Degree",
         "reg":"Reg No: BD158424520",
         "workingarea":"Jahangir nagor medical college and hospital",
         "at":"Sunday Monday Thusday",
-        "fee":"Taka: 650(incl,vat)per consulation",
-        "tk":255
+        "tk":650
     }
 ]
 

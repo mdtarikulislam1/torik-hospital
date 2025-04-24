@@ -43,7 +43,7 @@ setAdd(existingDoctor)
             <p className='text-gray-500'>{d.joggota}</p>
           </div>
           <div>
-            <p className='text-gray-500'>Appoinment fee {d.fee}</p>
+            <p className='text-gray-500'>Appoinment fee: {d.tk} taka+vat</p>
           </div>
         </div>
         <div className='flex justify-center mt-6'>

@@ -6,7 +6,7 @@ export default function Details() {
     const detail = useLoaderData()
     const {id} = useParams()
     const singledoctor = detail.find(doctors=>doctors.id===parseInt(id))
-   const {img,joggota,name,reg,fee,workingarea,at}=singledoctor||{}
+   const {img,joggota,name,reg,tk,workingarea,at}=singledoctor||{}
    const doctorAvailability = typeof at === 'string' ? at.split(' ') : [];
 
 
@@ -34,7 +34,7 @@ const handledoctor =()=>{
     <p className='text-lg text-gray-500'>Working at</p>
     <h4 className='font-semibold text-xl'>{workingarea}</h4>
     <p className='text-gray-500 py-2'>{reg}</p>
-    <p className='text-blue-600 font-semibold pb-8'>Consultation Fee:  {fee}</p>
+    <p className='text-blue-600 font-semibold pb-8'>Consultation Fee:  {tk}</p>
     <div>
     {
         doctorAvailability.map((day, index) => <button key={index} className="bg-amber-100 py-1 px-4 text-amber-600 border border-amber-500 mr-1 lg:mr-6 rounded-lg my-2">{day}</button>)
